@@ -22,8 +22,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/krecorder-26.08.3.tar.xz",
-                    "sha256": "6c0c8cea94241625bef4108026b57ed16199d1e58a6c3c3b8cd06044a6c161f8",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/krecorder-26.12.0.tar.xz",
+                    "sha256": "30dcb972cb47cdea4b96e6b935faed3e2c36ade8fd7321a7abbcc7d326494d34",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 241422,
